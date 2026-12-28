@@ -5,6 +5,7 @@ const JUDGES = [
  {
   "n": "Jill M. Pohlman",
   "slug": "judge-jill-pohlman",
+  "res": "Nov. 3: kept, 76.11% Yes",
   "court": "Supreme Court",
   "serving": "State of Utah",
   "counties": [
@@ -58,6 +59,7 @@ const JUDGES = [
  {
   "n": "Michele M. Christiansen Forster",
   "slug": "judge-christiansen-forster",
+  "res": "Nov. 3: kept, 79.27% Yes",
   "court": "Court of Appeals",
   "serving": "State of Utah",
   "counties": [
@@ -111,6 +113,7 @@ const JUDGES = [
  {
   "n": "Ryan M. Harris",
   "slug": "judge-ryan-harris",
+  "res": "Nov. 3: kept, 75.93% Yes",
   "court": "Court of Appeals",
   "serving": "State of Utah",
   "counties": [
@@ -164,6 +167,7 @@ const JUDGES = [
  {
   "n": "John Luthy",
   "slug": "judge-john-luthy",
+  "res": "Nov. 3: kept, 72.07% Yes",
   "court": "Court of Appeals",
   "serving": "State of Utah",
   "counties": [
@@ -217,6 +221,7 @@ const JUDGES = [
  {
   "n": "David N. Mortensen",
   "slug": "judge-david-mortensen",
+  "res": "Nov. 3: kept, 76.91% Yes",
   "court": "Court of Appeals",
   "serving": "State of Utah",
   "counties": [
@@ -270,6 +275,7 @@ const JUDGES = [
  {
   "n": "Amy Jo Oliver",
   "slug": "judge-amy-oliver",
+  "res": "Nov. 3: kept, 74.09% Yes",
   "court": "Court of Appeals",
   "serving": "State of Utah",
   "counties": [
@@ -323,6 +329,7 @@ const JUDGES = [
  {
   "n": "Gregory K. Orme",
   "slug": "judge-gregory-orme",
+  "res": "Nov. 3: kept, 77.62% Yes",
   "court": "Court of Appeals",
   "serving": "State of Utah",
   "counties": [
@@ -376,6 +383,7 @@ const JUDGES = [
  {
   "n": "Matthew Bates",
   "slug": "judge-matthew-bates",
+  "res": "Nov. 3: kept, 72.50% Yes",
   "court": "District Court",
   "serving": "Salt Lake County, Summit County, Tooele County",
   "counties": [
@@ -430,6 +438,7 @@ const JUDGES = [
  {
   "n": "Jared W. Eldridge",
   "slug": "judge-jared-eldridge",
+  "res": "Nov. 3: kept, 77.87% Yes",
   "court": "District Court",
   "serving": "Juab County, Millard County, Utah County, Wasatch County",
   "counties": [
@@ -458,6 +467,7 @@ const JUDGES = [
  {
   "n": "Eric Gentry",
   "slug": "judge-eric-gentry",
+  "res": "Nov. 3: kept, 81.19% Yes",
   "court": "District Court",
   "serving": "Beaver County, Iron County, Washington County",
   "counties": [
@@ -485,6 +495,7 @@ const JUDGES = [
  {
   "n": "Anthony L. Howell",
   "slug": "judge-anthony-howell",
+  "res": "Nov. 3: kept, 73.56% Yes",
   "court": "District Court",
   "serving": "Juab County, Millard County, Utah County, Wasatch County",
   "counties": [
@@ -513,6 +524,7 @@ const JUDGES = [
  {
   "n": "Mandy Larsen",
   "slug": "judge-mandy-larsen",
+  "res": "Nov. 3: kept, 81.58% Yes",
   "court": "District Court",
   "serving": "Garfield County, Kane County, Piute County, Sanpete County, Sevier County, Wayne County",
   "counties": [
@@ -543,6 +555,7 @@ const JUDGES = [
  {
   "n": "Thomas L. Low",
   "slug": "judge-thomas-low",
+  "res": "Nov. 3: kept, 69.46% Yes",
   "court": "District Court",
   "serving": "Juab County, Millard County, Utah County, Wasatch County",
   "counties": [
@@ -571,6 +584,7 @@ const JUDGES = [
  {
   "n": "Jason Nelson",
   "slug": "judge-jason-nelson",
+  "res": "Nov. 3: kept, 75.70% Yes",
   "court": "District Court",
   "serving": "Davis County, Morgan County, Weber County",
   "counties": [
@@ -598,6 +612,7 @@ const JUDGES = [
  {
   "n": "Kraig Powell",
   "slug": "judge-kraig-powell",
+  "res": "Nov. 3: kept, 75.03% Yes",
   "court": "District Court",
   "serving": "Juab County, Millard County, Utah County, Wasatch County",
   "counties": [
@@ -626,6 +641,7 @@ const JUDGES = [
  {
   "n": "Blaine Rawson",
   "slug": "judge-blaine-rawson",
+  "res": "Nov. 3: kept, 74.62% Yes",
   "court": "District Court",
   "serving": "Davis County, Morgan County, Weber County",
   "counties": [
@@ -653,6 +669,7 @@ const JUDGES = [
  {
   "n": "Coral Sanchez",
   "slug": "judge-coral-sanchez",
+  "res": "Nov. 3: kept, 76.83% Yes",
   "court": "District Court",
   "serving": "Salt Lake County, Summit County, Tooele County",
   "counties": [
@@ -680,6 +697,7 @@ const JUDGES = [
  {
   "n": "Todd M. Shaughnessy",
   "slug": "judge-todd-shaughnessy",
+  "res": "Nov. 3: kept, 75.71% Yes",
   "court": "District Court",
   "serving": "Salt Lake County, Summit County, Tooele County",
   "counties": [
@@ -707,6 +725,7 @@ const JUDGES = [
  {
   "n": "Charles A. Stormont",
   "slug": "judge-charles-stormont",
+  "res": "Nov. 3: kept, 72.63% Yes",
   "court": "District Court",
   "serving": "Salt Lake County, Summit County, Tooele County",
   "counties": [
@@ -734,6 +753,7 @@ const JUDGES = [
  {
   "n": "Jennifer L. Valencia",
   "slug": "judge-jennifer-valencia",
+  "res": "Nov. 3: kept, 70.61% Yes",
   "court": "District Court",
   "serving": "Davis County, Morgan County, Weber County",
   "counties": [
@@ -761,6 +781,7 @@ const JUDGES = [
  {
   "n": "Jay Winward",
   "slug": "judge-jay-winward",
+  "res": "Nov. 3: kept, 70.17% Yes",
   "court": "District Court",
   "serving": "Beaver County, Iron County, Washington County",
   "counties": [
@@ -788,6 +809,7 @@ const JUDGES = [
  {
   "n": "Steven K. Beck",
   "slug": "judge-steven-beck",
+  "res": "Nov. 3: kept, 78.19% Yes",
   "court": "Juvenile Court",
   "serving": "Salt Lake County, Summit County, Tooele County",
   "counties": [
@@ -815,6 +837,7 @@ const JUDGES = [
  {
   "n": "Craig M. Bunnell",
   "slug": "judge-craig-bunnell",
+  "res": "Nov. 3: kept, 76.81% Yes",
   "court": "Juvenile Court",
   "serving": "Carbon County, Emery County, Grand County, San Juan County",
   "counties": [
@@ -843,6 +866,7 @@ const JUDGES = [
  {
   "n": "Susan H. Eisenman",
   "slug": "judge-susan-eisenman",
+  "res": "Nov. 3: kept, 79.76% Yes",
   "court": "Juvenile Court",
   "serving": "Salt Lake County, Summit County, Tooele County",
   "counties": [
@@ -870,6 +894,7 @@ const JUDGES = [
  {
   "n": "Aaron Flater",
   "slug": "judge-aaron-flater",
+  "res": "Nov. 3: kept, 74.24% Yes",
   "court": "Juvenile Court",
   "serving": "Salt Lake County, Summit County, Tooele County",
   "counties": [
@@ -897,6 +922,7 @@ const JUDGES = [
  {
   "n": "Alex Goble",
   "slug": "judge-alex-goble",
+  "res": "Nov. 3: kept, 81.66% Yes",
   "court": "Juvenile Court",
   "serving": "Garfield County, Kane County, Piute County, Sanpete County, Sevier County, Wayne County",
   "counties": [
@@ -927,6 +953,7 @@ const JUDGES = [
  {
   "n": "Kirk M. Morgan",
   "slug": "judge-kirk-morgan",
+  "res": "Nov. 3: kept, 81.70% Yes",
   "court": "Juvenile Court",
   "serving": "Box Elder County, Cache County, Rich County",
   "counties": [
@@ -954,6 +981,7 @@ const JUDGES = [
  {
   "n": "Robert G. Neill",
   "slug": "judge-robert-neill",
+  "res": "Nov. 3: kept, 70.85% Yes",
   "court": "Juvenile Court",
   "serving": "Davis County, Morgan County, Weber County",
   "counties": [
@@ -981,6 +1009,7 @@ const JUDGES = [
  {
   "n": "Douglas Nielsen",
   "slug": "judge-douglas-nielsen",
+  "res": "Nov. 3: kept, 79.48% Yes",
   "court": "Juvenile Court",
   "serving": "Juab County, Millard County, Utah County, Wasatch County",
   "counties": [
@@ -1009,6 +1038,7 @@ const JUDGES = [
  {
   "n": "Jeffrey J. Noland",
   "slug": "judge-jeffrey-noland",
+  "res": "Nov. 3: kept, 77.87% Yes",
   "court": "Juvenile Court",
   "serving": "Davis County, Morgan County, Weber County",
   "counties": [
@@ -1036,6 +1066,7 @@ const JUDGES = [
  {
   "n": "Rick Westmoreland",
   "slug": "judge-rick-westmoreland",
+  "res": "Nov. 3: kept, 78.32% Yes",
   "court": "Juvenile Court",
   "serving": "Davis County, Morgan County, Weber County",
   "counties": [
@@ -1063,6 +1094,7 @@ const JUDGES = [
  {
   "n": "Jeri Allphin",
   "slug": "judge-jeri-allphin",
+  "res": "Nov. 3: kept, 80.00% Yes",
   "court": "Justice Court",
   "serving": "Daggett County Justice Court - Manila",
   "counties": [
@@ -1090,6 +1122,7 @@ const JUDGES = [
  {
   "n": "Chris Bown",
   "slug": "judge-chris-bown",
+  "res": "Nov. 3: kept, 75.18% Yes",
   "court": "Justice Court",
   "serving": "Riverton Municipal Justice Court",
   "counties": [
@@ -1117,6 +1150,7 @@ const JUDGES = [
  {
   "n": "Brian E. Brower",
   "slug": "judge-brian-brower",
+  "res": "Nov. 3: kept, Davis County 78.07% Yes; Morgan County 81.18% Yes",
   "court": "Justice Court",
   "serving": "Morgan County Justice Court, Sunset Municipal Justice Court",
   "counties": [
@@ -1145,6 +1179,7 @@ const JUDGES = [
  {
   "n": "Jon R. Carpenter",
   "slug": "judge-jon-carpenter",
+  "res": "Nov. 3: kept, Carbon County 70.32% Yes; Emery County 80.36% Yes",
   "court": "Justice Court",
   "serving": "East Carbon City Municipal Justice Court, Emery County Justice Court",
   "counties": [
@@ -1173,6 +1208,7 @@ const JUDGES = [
  {
   "n": "Augustus G. Chin",
   "slug": "judge-augustus-chin",
+  "res": "Nov. 3: kept, 81.00% Yes",
   "court": "Justice Court",
   "serving": "Holladay Municipal Justice Court",
   "counties": [
@@ -1200,6 +1236,7 @@ const JUDGES = [
  {
   "n": "Trevor Layne Cook",
   "slug": "judge-trevor-cook",
+  "res": "Nov. 3: kept, 84.28% Yes",
   "court": "Justice Court",
   "serving": "Rich County Justice Court",
   "counties": [
@@ -1225,6 +1262,7 @@ const JUDGES = [
  {
   "n": "Paul C. Farr",
   "slug": "judge-paul-farr",
+  "res": "Nov. 3: kept, 76.61% Yes",
   "court": "Justice Court",
   "serving": "Alta Municipal Justice Court",
   "counties": [
@@ -1252,6 +1290,7 @@ const JUDGES = [
  {
   "n": "Lisa Garner",
   "slug": "judge-lisa-garner",
+  "res": "Nov. 3: kept, Draper 80.22% Yes; Herriman 78.14% Yes",
   "court": "Justice Court",
   "serving": "Draper Municipal Justice Court, Herriman City Municipal Justice Court",
   "counties": [
@@ -1280,6 +1319,7 @@ const JUDGES = [
  {
   "n": "K. Jake Graff",
   "slug": "judge-jake-graff",
+  "res": "Nov. 3: kept, 80.86% Yes",
   "court": "Justice Court",
   "serving": "Santa Clara Municipal Justice Court",
   "counties": [
@@ -1307,6 +1347,7 @@ const JUDGES = [
  {
   "n": "Eric Jewell",
   "slug": "judge-eric-jewell",
+  "res": "Nov. 3: kept, 79.80% Yes",
   "court": "Justice Court",
   "serving": "Springville Municipal Justice Court",
   "counties": [
@@ -1334,6 +1375,7 @@ const JUDGES = [
  {
   "n": "Michael S. Junk",
   "slug": "judge-michael-junk",
+  "res": "Nov. 3: kept, 76.89% Yes",
   "court": "Justice Court",
   "serving": "North Ogden Municipal Justice Court, Ogden Municipal Justice Court",
   "counties": [
@@ -1362,6 +1404,7 @@ const JUDGES = [
  {
   "n": "Kelly Laws",
   "slug": "judge-kelly-laws",
+  "res": "Nov. 3: kept, 78.73% Yes",
   "court": "Justice Court",
   "serving": "Blanding Municipal Justice Court",
   "counties": [
@@ -1389,6 +1432,7 @@ const JUDGES = [
  {
   "n": "Jojo Liu",
   "slug": "judge-jojo-liu",
+  "res": "Nov. 3: kept, 75.37% Yes",
   "court": "Justice Court",
   "serving": "Salt Lake City Municipal Justice Court",
   "counties": [
@@ -1416,6 +1460,7 @@ const JUDGES = [
  {
   "n": "Matthew Lorz",
   "slug": "judge-matthew-lorz",
+  "res": "Nov. 3: kept, 82.64% Yes",
   "court": "Justice Court",
   "serving": "Wellsville Municipal Justice Court",
   "counties": [
@@ -1443,6 +1488,7 @@ const JUDGES = [
  {
   "n": "Mark McIff",
   "slug": "judge-mark-mciff",
+  "res": "Nov. 3: kept, Sanpete County 79.78% Yes; Wayne County 81.21% Yes",
   "court": "Justice Court",
   "serving": "Ephraim Municipal Justice Court, Fairview Municipal Justice Court, Fountain Green Municipal Justice Court, Moroni Municipal Justice Court, Sanpete County Justice Court, Spring City Municipal Justice Court, Wayne County Justice Court",
   "counties": [
@@ -1475,6 +1521,7 @@ const JUDGES = [
  {
   "n": "Bryan Jon Memmott",
   "slug": "judge-bryan-memmott",
+  "res": "Nov. 3: kept, 75.73% Yes",
   "court": "Justice Court",
   "serving": "Plain City Municipal Justice Court, Uintah Municipal Justice Court",
   "counties": [
@@ -1503,6 +1550,7 @@ const JUDGES = [
  {
   "n": "Trent Nelson",
   "slug": "judge-trent-nelson",
+  "res": "Nov. 3: NOT kept, 55.98% No",
   "court": "Justice Court",
   "serving": "Roy/Weber County Justice Court",
   "counties": [
@@ -1530,6 +1578,7 @@ const JUDGES = [
  {
   "n": "Paul Olds",
   "slug": "judge-paul-olds",
+  "res": "Nov. 3: kept, 76.87% Yes",
   "court": "Justice Court",
   "serving": "Farr West Municipal Justice Court, Pleasant View Municipal Justice Court, Washington Terrace Municipal Justice Court",
   "counties": [
@@ -1559,6 +1608,7 @@ const JUDGES = [
  {
   "n": "Gary D. Owens",
   "slug": "judge-gary-owens",
+  "res": "Nov. 3: kept, 85.11% Yes",
   "court": "Justice Court",
   "serving": "Garfield County Justice Court",
   "counties": [
@@ -1584,6 +1634,7 @@ const JUDGES = [
  {
   "n": "Kelton Shawn Patten",
   "slug": "judge-kelton-patten",
+  "res": "Nov. 3: kept, 78.59% Yes",
   "court": "Justice Court",
   "serving": "Utah County Justice Court",
   "counties": [
@@ -1609,6 +1660,7 @@ const JUDGES = [
  {
   "n": "Ray R. Richards",
   "slug": "judge-ray-richards",
+  "res": "Nov. 3: kept, 81.65% Yes",
   "court": "Justice Court",
   "serving": "Naples Municipal Justice Court, Uintah Municipal Justice Court",
   "counties": [
@@ -1636,6 +1688,7 @@ const JUDGES = [
  {
   "n": "Kelly N. Schaeffer-Bullock",
   "slug": "judge-schaeffer-bullock",
+  "res": "Nov. 3: kept, 80.37% Yes",
   "court": "Justice Court",
   "serving": "Highland/Alpine Municipal Justice Court",
   "counties": [
@@ -1664,6 +1717,7 @@ const JUDGES = [
  {
   "n": "Clay Willard Stucki",
   "slug": "judge-clay-stucki",
+  "res": "Nov. 3: kept, 73.65% Yes",
   "court": "Justice Court",
   "serving": "Ogden Municipal Justice Court",
   "counties": [
@@ -1691,6 +1745,7 @@ const JUDGES = [
  {
   "n": "George F. Vo-Duc",
   "slug": "judge-george-vo-duc",
+  "res": "Nov. 3: kept, 75.07% Yes",
   "court": "Justice Court",
   "serving": "Midvale Municipal Justice Court",
   "counties": [
@@ -1718,6 +1773,7 @@ const JUDGES = [
  {
   "n": "John Carl Ynchausti",
   "slug": "judge-john-ynchausti",
+  "res": "Nov. 3: kept, 77.51% Yes",
   "court": "Justice Court",
   "serving": "Davis County Justice Court",
   "counties": [
