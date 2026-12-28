@@ -312,6 +312,29 @@
   .hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block;}
   @media(max-width:600px){.hb-bar{padding:8px 16px}.hb-bar img{width:38px;height:38px}.hb-name{font-size:13px}.hb-sub{font-size:11.5px}}
 </style>
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold{clear:both}details.jumpfold .jump-sum{text-transform:none!important;letter-spacing:0!important}details.jumpfold .jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important;padding:0!important;max-width:none!important;background:transparent!important}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.wrap>details.jumpfold{margin:18px 0;border:1px solid #e3dccb;border-radius:8px}
+</style>
 </head>
 <body>
 <div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span></span></a></div>
@@ -327,25 +350,26 @@
       <span class="meta-pill">Republican Primary: Brammer defeated Kelly Smith, June 23, 2026</span>
       <span class="meta-pill">General Election: Nov. 3, 2026 — Brammer (R) vs. Myers (D) vs. Woodfield (Forward)</span>
       <span class="meta-pill">$217,005 Brammer raised vs. $65,000 Smith / $17,808 Myers / $3,285 Woodfield</span>
-      <span class="meta-pill">Posted Sept. 12, 2026 · Updated Oct. 26, 2026</span>
+      <span class="meta-pill">Posted Sept. 12, 2026 &middot; Page look updated Dec. 27, 2026 · Updated Oct. 26, 2026</span>
     </div>
   </div>
 </header>
 
-<nav class="jump">
-  <a href="#race">The Race</a>
-  <a href="#primary">The Primary</a>
-  <a href="#pac">The PAC Finding</a>
-  <a href="#general">The General</a>
-  <a href="#record">Brammer's Record</a>
-  <a href="#scorecard">Scorecard</a>
-  <a href="#funding">Funding at a Glance</a>
-  <a href="#october">New: After the Primary</a>
-  <a href="#scope">Note on Scope</a>
-  <a href="#questions">Questions Worth Asking</a>
-  <a href="#conclusion">Conclusion</a>
-  <a href="#sources">Sources</a>
-</nav>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#race">The Race</a>
+<a href="#primary">The Primary</a>
+<a href="#pac">The PAC Finding</a>
+<a href="#general">The General</a>
+<a href="#record">Brammer's Record</a>
+<a href="#scorecard">Scorecard</a>
+<a href="#funding">Funding at a Glance</a>
+<a href="#october">New: After the Primary</a>
+<a href="#scope">Note on Scope</a>
+<a href="#questions">Questions Worth Asking</a>
+<a href="#conclusion">Conclusion</a>
+</div></nav>
+</details>
 
 <main>
 
@@ -498,7 +522,11 @@ flowchart TD
 
 <details class="acc claim">
   <summary>"Local control"</summary>
-  <div class="acc-body"><p>Two of his own sponsored bills move authority in the opposite direction: SJR005 and HB0366 concentrate case-transfer power in state-level offices (the AG, the Governor, the Legislature) rather than leaving it with locally assigned judges, and HB0017 broadens where a Public Infrastructure District can hold its meetings from the district's own boundaries out to its much-larger creating city or county — moving meetings further from, not closer to, the residents directly affected. Notably, Brammer himself served over five years on the Highland City Planning Commission, working directly on zoning and development issues — direct hands-on experience with exactly the kind of local land-use transparency question HB0017 weakens.</p></div>
+  <div class="acc-body"><p>Two of his own sponsored bills move authority in the opposite direction: SJR005 and HB0366 concentrate case-transfer power in state-level offices (the AG, the Governor, the Legislature) rather than leaving it with locally assigned judges, and HB0017 broadens where a Public Infrastructure District can hold its meetings from the district's own boundaries out to its much-larger creating city or county — moving meetings further from, not closer to, the residents directly affected. Notably, Brammer himself served over five years on the Highland City Planning Commission, working directly on zoning and development issues — direct hands-on experience with exactly the kind of local land-use transparency question HB0017 weakens.</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/Transparency/who-decides-part-2-courts.html#:~:text=A%20month%20later%20H.B.%20366%20rewrote%20the%20rule">How the panel rule changed a month later &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> This paragraph names S.J.R. 5 and H.B. 366. That one puts them in order.</p></div>
+</div>
+</div>
 </details>
 
 <details class="acc claim">

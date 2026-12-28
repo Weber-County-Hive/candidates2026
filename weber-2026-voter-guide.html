@@ -100,42 +100,64 @@ p.callout{border-left:4px solid var(--gold);background:var(--tint);padding:10px 
 p.cf{margin-top:6px;}
 .toc li.sub{margin-left:14px;font-size:.92em;}
 </style>
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold{clear:both}details.jumpfold .jump-sum{text-transform:none!important;letter-spacing:0!important}details.jumpfold .jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important;padding:0!important;max-width:none!important;background:transparent!important}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.wrap>details.jumpfold{margin:18px 0;border:1px solid #e3dccb;border-radius:8px}
+</style>
 </head>
 <body>
 <div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span></span></a></div>
 <div class="wrap">
-<nav class="toc" aria-label="Contents">
-  <div class="k">Contents</div>
-  <ol>
-    <li><a href="#how-this-guide-works">How this guide works</a></li>
-    <li class="sub"><a href="#key-voting-dates-weber-county">Key voting dates</a></li>
-    <li><a href="#six-things-to-look-at">Six things to look at</a></li>
-    <li class="sub"><a href="#cautions">Cautions</a></li>
-    <li><a href="#your-2026-weber-county-ballot">Your 2026 Weber County ballot</a></li>
-    <li><a href="#what-the-records-show-races-the-hive-has">What the records show: races the Hive has reviewed</a></li>
-    <li class="sub"><a href="#utah-house-district-6-plain-city-willard">Utah House District 6</a></li>
-    <li class="sub"><a href="#utah-house-district-7-north-ogden">Utah House District 7</a></li>
-    <li class="sub"><a href="#utah-house-district-8-ogden-valley-pleas">Utah House District 8</a></li>
-    <li class="sub"><a href="#utah-house-district-9-west-haven-central">Utah House District 9</a></li>
-    <li class="sub"><a href="#utah-house-district-10-east-and-south-og">Utah House District 10</a></li>
-    <li class="sub"><a href="#utah-house-district-11-washington-terrac">Utah House District 11</a></li>
-    <li class="sub"><a href="#utah-house-district-12-roy-hooper">Utah House District 12</a></li>
-    <li class="sub"><a href="#utah-senate-district-5-davis-morgan-and-">Utah Senate District 5</a></li>
-    <li class="sub"><a href="#state-school-board-district-2">State School Board District 2</a></li>
-    <li class="sub"><a href="#u-s-house-district-2">U.S. House District 2</a></li>
-    <li><a href="#one-pattern-across-several-weber-races">One pattern across several Weber races</a></li>
-    <li><a href="#races-the-hive-has-not-reviewed-where-to">Races the Hive has not reviewed — where to look</a></li>
-    <li class="sub"><a href="#u-s-house-money-from-the-fec-through-jun">U.S. House money, from the FEC</a></li>
-    <li><a href="#same-form-different-answers">Same form, different answers</a></li>
-    <li class="sub"><a href="#what-you-can-do-ask-the-people-who-recei">What you can do: ask the people who receive the forms</a></li>
-    <li><a href="#where-to-find-the-records">Where to find the records</a></li>
-  </ol>
-</nav>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#how-this-guide-works">How this guide works</a>
+<a href="#key-voting-dates-weber-county">Key voting dates</a>
+<a href="#six-things-to-look-at">Six things to look at</a>
+<a href="#cautions">Cautions</a>
+<a href="#your-2026-weber-county-ballot">Your 2026 Weber County ballot</a>
+<a href="#what-the-records-show-races-the-hive-has">What the records show: races the Hive has reviewed</a>
+<a href="#utah-house-district-6-plain-city-willard">Utah House District 6</a>
+<a href="#utah-house-district-7-north-ogden">Utah House District 7</a>
+<a href="#utah-house-district-8-ogden-valley-pleas">Utah House District 8</a>
+<a href="#utah-house-district-9-west-haven-central">Utah House District 9</a>
+<a href="#utah-house-district-10-east-and-south-og">Utah House District 10</a>
+<a href="#utah-house-district-11-washington-terrac">Utah House District 11</a>
+<a href="#utah-house-district-12-roy-hooper">Utah House District 12</a>
+<a href="#utah-senate-district-5-davis-morgan-and-">Utah Senate District 5</a>
+<a href="#state-school-board-district-2">State School Board District 2</a>
+<a href="#u-s-house-district-2">U.S. House District 2</a>
+<a href="#one-pattern-across-several-weber-races">One pattern across several Weber races</a>
+<a href="#races-the-hive-has-not-reviewed-where-to">Races the Hive has not reviewed — where to look</a>
+<a href="#u-s-house-money-from-the-fec-through-jun">U.S. House money, from the FEC</a>
+<a href="#same-form-different-answers">Same form, different answers</a>
+<a href="#what-you-can-do-ask-the-people-who-recei">What you can do: ask the people who receive the forms</a>
+<a href="#where-to-find-the-records">Where to find the records</a>
+</div></nav>
+</details>
 <main>
 <div class="eyebrow">The Weber County Hive · Utah Hive Politics</div>
 <h1>What to Look At Before You Vote</h1>
 <p class="lede">Weber County, 2026 general election. A records-based guide to choosing a candidate: what to check, where to find it, and what the public record shows for the Weber County races the Hive has reviewed.</p>
-<p class="small"> Updated Oct. 2, 2026. <a href="index.html">All 2026 case files</a></p>
+<p class="small"> Updated Oct. 2, 2026 &middot; Page look updated Dec. 27, 2026. <a href="index.html">All 2026 case files</a></p>
 <p class="callout">The Hive does not endorse candidates. Everything in this guide comes from public records and candidates’ own public statements. Where a candidate has publicly explained something, that explanation appears next to the record.</p>
 <p class="small"><strong>Print or save this guide:</strong> <a href="Weber-County-2026-Voter-Guide.pdf" target="_blank" rel="noopener">PDF (opens in your browser, prints well)</a> · <a href="Weber-County-2026-Voter-Guide.docx" download>Word document (downloads)</a> · <a href="Weber-2026-Take-Home-Checklist.pdf" target="_blank" rel="noopener">One-page checklist</a></p>
 

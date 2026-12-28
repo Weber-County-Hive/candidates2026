@@ -16,6 +16,29 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://weber-county-hive.github.io/utah-maps/utah-geo.js"></script>
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold{clear:both}details.jumpfold .jump-sum{text-transform:none!important;letter-spacing:0!important}details.jumpfold .jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important;padding:0!important;max-width:none!important;background:transparent!important}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.wrap>details.jumpfold{margin:18px 0;border:1px solid #e3dccb;border-radius:8px}
+</style>
 </head>
 <body>
 <div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span></span></a></div>
@@ -29,7 +52,7 @@
     <div class="case-kicker">Judge 34 of 57 &middot; Justice Court &middot; Salt Lake County</div>
     <h1 class="case-title">Judge Chris Bown</h1>
     <p class="case-dek">On the Nov. 3, 2026 ballot for retention as a justice court judge, serving Riverton Municipal Justice Court. JPEC&rsquo;s finding: <b>Meets or Exceeds Performance Standards</b>, commission vote 13-0, with 95% of survey respondents recommending retention.</p>
-    <p class="updated">Posted Oct. 17, 2026 &middot; Updated Oct. 17, 2026, from JPEC&rsquo;s 2026 report.</p>
+    <p class="updated">Posted Oct. 17, 2026 &middot; Page look updated Dec. 27, 2026 &middot; Updated Oct. 17, 2026, from JPEC&rsquo;s 2026 report.</p>
   </div>
   
   <div class="stat-row">
@@ -38,7 +61,19 @@
   <div class="stat"><div class="stat-num">13-0</div><div class="stat-label">JPEC commission vote</div></div>
   <div class="stat"><div class="stat-num">8 of 8</div><div class="stat-label">Minimum standards passed</div></div>
 </div>
-  <nav class="jumpnav" aria-label="Sections"><a href="#grades">Grades</a><a href="#where">Where</a><a href="#path">How they got here</a><a href="#scores">Scores</a><a href="#report">JPEC&rsquo;s report</a><a href="#bio">Bio</a><a href="#connections">Connections</a><a href="#ask">Who to ask</a><a href="#sources">Sources</a></nav>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#grades">Grades</a>
+<a href="#where">Where</a>
+<a href="#path">How they got here</a>
+<a href="#scores">Scores</a>
+<a href="#report">JPEC&rsquo;s report</a>
+<a href="#bio">Bio</a>
+<a href="#connections">Connections</a>
+<a href="#ask">Who to ask</a>
+<a href="#sources">Sources</a>
+</div></nav>
+</details>
 
   <h2 class="sect" id="grades">Hive judge-rubric grades</h2>
   <p class="scale-line"><b>How to read the grades:</b> A C means the record meets what Utah law requires, the status quo. A B or A means the judge went beyond it, and the record shows it. D means the judge passed JPEC&rsquo;s minimum but JPEC rates that area below the judge&rsquo;s peers; F means below JPEC&rsquo;s legal minimum score of 3.6. Every grade is taken from JPEC&rsquo;s own published wording, the same way for all 57 judges. No grade is based on how any case came out, or on who appointed the judge.</p>
@@ -51,7 +86,7 @@
   <script>window.JUDGE_GEO={"statewide": false, "counties": ["Salt Lake"], "cities": ["Riverton"]};</script>
 
   <h2 class="sect" id="path">How this judge got on your ballot</h2>
-  <p>Bown was appointed to the Taylorsville Justice Court in May 2021, and the Riverton Justice Court in February 2023. Judge Bown received a degree in political science from Brigham Young University in 1996. Befor</p>
+  <p>Bown was appointed to the Taylorsville Justice Court in May 2021, and the Riverton Justice Court in February 2023. Judge Bown received a degree in political science from Brigham Young University in 1996. Before attending law school, he was a court clerk for the Third District Court. <a href="#bio">Full bio below &darr;</a></p>
   <div class="mermaid-wrap"><div class="mermaid">
 flowchart TD
   A["Appointed 2021<br/>(bio does not say by whom)"] --> B["Certified by the<br/>Utah Judicial Council"]

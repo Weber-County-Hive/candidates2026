@@ -12,6 +12,29 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="judges.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold{clear:both}details.jumpfold .jump-sum{text-transform:none!important;letter-spacing:0!important}details.jumpfold .jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important;padding:0!important;max-width:none!important;background:transparent!important}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.wrap>details.jumpfold{margin:18px 0;border:1px solid #e3dccb;border-radius:8px}
+</style>
 </head>
 <body>
 <div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span></span></a></div>
@@ -25,9 +48,20 @@
     <div class="case-kicker">Candidates 2026 &middot; Judicial retention &middot; Plain-words guide</div>
     <h1 class="case-title">How Judges Get on Your Ballot</h1>
     <p class="case-dek">Utah voters never pick a judge. They decide whether to keep one. Here is how a judge gets the seat, who grades them before you vote, what the grades mean, and the rules that changed in 2026.</p>
-    <p class="updated">Posted Oct. 17, 2026 &middot; Updated Oct. 17, 2026.</p>
+    <p class="updated">Posted Oct. 17, 2026 &middot; Page look updated Dec. 27, 2026 &middot; Updated Oct. 17, 2026.</p>
   </div>
-  <nav class="jumpnav"><a href="#steps">The four steps</a><a href="#vote">Your vote</a><a href="#jpec">Who grades judges</a><a href="#rubric">Hive grades</a><a href="#money">Money rules</a><a href="#discipline">Discipline</a><a href="#2026">2026 changes</a><a href="#sources">Sources</a></nav>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#steps">The four steps</a>
+<a href="#vote">Your vote</a>
+<a href="#jpec">Who grades judges</a>
+<a href="#rubric">Hive grades</a>
+<a href="#money">Money rules</a>
+<a href="#discipline">Discipline</a>
+<a href="#2026">2026 changes</a>
+<a href="#sources">Sources</a>
+</div></nav>
+</details>
 
   <h2 class="sect" id="steps">The four steps</h2>
   <p>Utah&rsquo;s courts describe judge selection in four steps: <b>nomination, appointment, confirmation and retention election.</b> A nominating commission screens applicants and sends a short list; the governor appoints from that list; the Utah Senate confirms; then, at the end of each term, voters decide whether to keep the judge.</p>
@@ -82,6 +116,10 @@ flowchart TD
   <li><b>H.B. 540</b> requires judges and court commissioners to file annual financial disclosures that will be posted online. The Judicial Council is setting the rules.</li>
   <li><b>H.B. 262</b> (not passed) would have required 67% Yes for any judge to stay, instead of a simple majority. See the <a href="jason-kyle-hd8.html">HD-8 case file</a>.</li>
   </ul>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/committees/weber-hive-committee-judicial-confirmation.html#:~:text=full%20Senate%20voted%20Nov.%2018%2C%202026">Who got the new judge seats, and how senators voted &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> S.B. 134 added the seats. That page shows who filled them.</p></div>
+</div>
+
 
   <details id="sources"><summary>Sources</summary><div class="details-body"><ul class="sources">
   <li><a href="https://www.utcourts.gov/en/courts/other-court-info/knowcts/jud-sel.html" target="_blank" rel="noopener">Utah Courts: Judge Selection and Evaluation</a></li>

@@ -210,6 +210,29 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <link rel="stylesheet" href="hive-look.css">
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold{clear:both}details.jumpfold .jump-sum{text-transform:none!important;letter-spacing:0!important}details.jumpfold .jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important;padding:0!important;max-width:none!important;background:transparent!important}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.wrap>details.jumpfold{margin:18px 0;border:1px solid #e3dccb;border-radius:8px}
+</style>
 </head>
 
 <body>
@@ -231,9 +254,29 @@
   </div>
 </div></div>
 
-<nav class="jumpnav" aria-label="Sections"><div class="wrap">
-  <a href="#start">Start here</a><a href="#district">The district</a><a href="#words">Words</a><a href="#money">MacPherson&rsquo;s money</a><a href="#spending">His spending</a><a href="#finch-money">Finch&rsquo;s money</a><a href="#finch-spending">His spending</a><a href="#record">MacPherson&rsquo;s record</a><a href="#stands">Where they stand</a><a href="#disclosure">Disclosure forms</a><a href="#connections">Connections</a><a href="#compete">Can they compete?</a><a href="#rubric">Rubric</a><a href="#ask">Questions</a><a href="#limits">Limits</a>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#start">Start here</a>
+<a href="#district">The district</a>
+<a href="#words">Words</a>
+<a href="#money">MacPherson&rsquo;s money</a>
+<a href="#spending">His spending</a>
+<a href="#finch-money">Finch&rsquo;s money</a>
+<a href="#finch-spending">His spending</a>
+<a href="#record">MacPherson&rsquo;s record</a>
+<a href="#stands">Where they stand</a>
+<a href="#disclosure">Disclosure forms</a>
+<a href="#connections">Connections</a>
+<a href="#compete">Can they compete?</a>
+<a href="#rubric">Rubric</a>
+<a href="#ask">Questions</a>
+<a href="#limits">Limits</a>
 </div></nav>
+</details>
+<div class="jw" style="max-width:1040px;margin:0 auto;padding:0 20px"><div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/Utah-House/weber-hive-macpherson.html#:~:text=Lost%20his%20seat%20Nov.%203%2C%202026">How the election came out &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> This page was written before the vote. That one has the Nov. 3 count.</p></div>
+</div>
+</div>
 
 <section id="start"><div class="wrap">
   <div class="eyebrow">START HERE</div>
@@ -325,6 +368,7 @@
         <div class="flip-face flip-back"><div>The senator who carries a House bill in the Senate, or the representative who carries a Senate bill in the House.</div></div></div></button>
 
   </div>
+<p class="hx-words"><a href="https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-terms.html">See all words we explain &rarr;</a></p>
 </div></section>
 
 <section id="money"><div class="wrap">
@@ -957,6 +1001,10 @@
     <p><strong>H.B. 600</strong> would have let voters reject a Utah Supreme Court opinion finding a state law unconstitutional: signatures from 8% of active voters statewide and in 15 Senate districts, filed within days of the ruling, with the opinion stayed until an election. It died without a vote. <strong>H.J.R. 21</strong>, the matching court rules for panels, also died.</p>
     <p><strong>H.R. 8</strong> censures Seventh District Judge Don M. Torgerson over his remarks, including &ldquo;I&rsquo;ve seen worse,&rdquo; at a May 20, 2025 sentencing in a child sexual exploitation case. It passed the House 67&ndash;3 on March 3, 2026 and directs that copies go to the judge, the Judicial Conduct Commission and the Judicial Council. It needs no Senate vote. Sen. McKell called it &ldquo;misguided,&rdquo; per Utah News Dispatch.</p>
     <p>The Utah State Bar warned the panel structure &ldquo;invites strategic filings designed to obtain more favorable outcomes rather than impartial adjudication,&rdquo; per Utah News Dispatch. The courts&rsquo; administrator said it would &ldquo;apply more judicial minds to some of the toughest questions.&rdquo; See also this outlet&rsquo;s <a href="https://weber-county-hive.github.io/committees/weber-hive-committee-judiciary.html">judiciary committee page</a>.</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/Transparency/who-decides-part-2-courts.html#:~:text=A%20month%20later%20H.B.%20366%20rewrote%20the%20rule">How the three-judge panel rule changed a month later &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> H.B. 392 set up the panels. That paragraph shows what changed next.</p></div>
+</div>
+
     <span class="rc-tag">Introduced bills and compare documents read through a web text reader; H.B. 392&rsquo;s enrolled text not read directly</span>
   </div>
   </details>
@@ -965,6 +1013,10 @@
   <div class="record-card">
     <h3>S.B. 188 (2025) and H.B. 273 (2026)</h3>
     <p><strong>S.B. 188</strong>, Sen. Keith Grover&rsquo;s &ldquo;School District Modifications,&rdquo; was changed in the House Education Committee on Feb. 27, 2025 by an amendment MacPherson moved (12&ndash;0). It says a lease revenue bond issued by a new or reorganized district in these circumstances &ldquo;is not subject to the combined total limitation.&rdquo; Alpine&rsquo;s $201 million lease revenue bonds followed. See <a href="sd23-grover-smith.html">Case 29</a> and the <a href="https://weber-county-hive.github.io/Bill-Tracker/water-land-property-rights-local-power-bills.html">water and land tracker</a> (grade F).</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb188-lease-revenue-bonds.html#:~:text=The%20exemption%20was%20added%20Feb.%2027%2C%202025">S.B. 188: how the exemption got in &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> Same amendment. That page has the committee minutes and who voted for it.</p></div>
+</div>
+
     <p><strong>H.B. 273</strong>, Rep. Ariel Defay&rsquo;s &ldquo;Classroom Technology Amendments&rdquo; (signed), carries a House amendment whose document lists MacPherson as its proposer. This outlet&rsquo;s tracker grades the bill D, finding its instructional-technology standard was changed in a way that lets general-purpose tools qualify.</p>
     <span class="rc-tag">S.B. 188 from House Education Committee minutes (read for Case 29); H.B. 273 amendment document read through a web text reader</span>
   </div>
@@ -1220,7 +1272,7 @@ flowchart LR
   </details>
 </div></section>
 
-<footer><div class="wrap">The Weber County Hive &middot; Public records only &middot; No comment requested &middot; Posted Sept. 25, 2026 · Updated Dec. 22, 2026</div></footer>
+<footer><div class="wrap">The Weber County Hive &middot; Public records only &middot; No comment requested &middot; Posted Sept. 25, 2026 &middot; Page look updated Dec. 27, 2026 · Updated Dec. 22, 2026</div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script><script>
 if (window.mermaid) { mermaid.initialize({ startOnLoad: true, theme: 'neutral', fontFamily: 'IBM Plex Mono, monospace', themeVariables: { fontSize: '22px' }, flowchart:{htmlLabels:true, curve:'basis', useMaxWidth:true, nodeSpacing:40, rankSpacing:70} }); }
 document.querySelectorAll('.flip').forEach(b=>b.addEventListener('click',()=>{b.classList.toggle('flipped');b.setAttribute('aria-pressed',b.classList.contains('flipped'));}));

@@ -202,11 +202,34 @@
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold{clear:both}details.jumpfold .jump-sum{text-transform:none!important;letter-spacing:0!important}details.jumpfold .jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important;padding:0!important;max-width:none!important;background:transparent!important}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.wrap>details.jumpfold{margin:18px 0;border:1px solid #e3dccb;border-radius:8px}
+</style>
 </head>
 
 <body>
 <div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span></span></a></div>
-<div class="hb-dates">Posted Sept. 24, 2026 · Updated Oct. 2, 2026</div>
+<div class="hb-dates">Posted Sept. 24, 2026 &middot; Page look updated Dec. 27, 2026 · Updated Oct. 2, 2026</div>
 <header class="band"><div class="wrap">
   <a class="brandmark" href="index.html">Weber County Hive — Candidates 2026</a>
   <nav class="topnav"><a href="index.html">Docket</a><a href="https://webercountyhive.substack.com" target="_blank" rel="noopener">Substack</a></nav>
@@ -224,9 +247,24 @@
   </div>
 </div></div>
 
-<nav class="jumpnav" aria-label="Sections"><div class="wrap">
-  <a href="#start">Start here</a><a href="#words">Words</a><a href="#money">Winterton&rsquo;s money</a><a href="#spending">Spending</a><a href="#mcrae-money">McRae&rsquo;s money</a><a href="#record">Winterton&rsquo;s record</a><a href="#claims">McRae&rsquo;s claims checked</a><a href="#stands">Where they stand</a><a href="#disclosure">Disclosure forms</a><a href="#connections">Connections</a><a href="#compete">Can they compete?</a><a href="#rubric">Rubric</a><a href="#ask">Questions</a><a href="#limits">Limits</a>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#start">Start here</a>
+<a href="#words">Words</a>
+<a href="#money">Winterton&rsquo;s money</a>
+<a href="#spending">Spending</a>
+<a href="#mcrae-money">McRae&rsquo;s money</a>
+<a href="#record">Winterton&rsquo;s record</a>
+<a href="#claims">McRae&rsquo;s claims checked</a>
+<a href="#stands">Where they stand</a>
+<a href="#disclosure">Disclosure forms</a>
+<a href="#connections">Connections</a>
+<a href="#compete">Can they compete?</a>
+<a href="#rubric">Rubric</a>
+<a href="#ask">Questions</a>
+<a href="#limits">Limits</a>
 </div></nav>
+</details>
 
 <section id="start"><div class="wrap">
   <div class="eyebrow">START HERE</div>
@@ -282,6 +320,7 @@
         <div class="flip-face flip-back"><div>A House bill needs a senator to carry it in the Senate. Winterton is listed as Senate sponsor on a later version of 2025&rsquo;s H.B. 540.</div></div></div></button>
 
   </div>
+<p class="hx-words"><a href="https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-terms.html">See all words we explain &rarr;</a></p>
 </div></section>
 
 <section id="money"><div class="wrap">
@@ -856,6 +895,10 @@
   <div class="record-card" style="margin-top:10px;">
     <h3>The mineral lease fund and his former employer</h3>
     <p>Winterton&rsquo;s 2019 Senate disclosure form listed his employer as Jones and DeMille Engineering, &ldquo;Client relations consultant.&rdquo; Jones and DeMille is listed on the Rural Utah Infrastructure Coalition&rsquo;s (formerly the Seven County Infrastructure Coalition&rsquo;s) website as its planning and engineering provider. Winterton was the primary sponsor of S.B. 176 (2021), a change to how the Permanent Community Impact Fund Board may spend mineral lease money that critics tied to the Coalition&rsquo;s Uinta Basin Railway and Winterton called an &ldquo;innocuous clarification,&rdquo; and of S.B. 111 (2022), which restructured that board. His 2026 form lists a different previous employer, Civil Consulting &amp; Funding LLC of Roosevelt, described with the same words: &ldquo;Civil engineering services, Client relations consultant.&rdquo;</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/committees/weber-hive-committee-cib-confirmation.html#:~:text=June%2013%2C%202019%20minutes%20show%20the%20board%20voted">The minutes of the 2019 railway grant vote &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> This section is about his employer that year. That paragraph has the vote he seconded.</p></div>
+</div>
+
     <span class="rc-tag">Both disclosure forms name the job</span>
   </div>
   </details>

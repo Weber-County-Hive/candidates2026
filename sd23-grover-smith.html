@@ -203,11 +203,34 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <link rel="stylesheet" href="hive-look.css">
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold{clear:both}details.jumpfold .jump-sum{text-transform:none!important;letter-spacing:0!important}details.jumpfold .jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important;padding:0!important;max-width:none!important;background:transparent!important}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.wrap>details.jumpfold{margin:18px 0;border:1px solid #e3dccb;border-radius:8px}
+</style>
 </head>
 
 <body>
 <div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee-mark.png" alt="Weber County Hive bee mark"><span><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span></span></a></div>
-<div class="hb-dates">Posted Sept. 24, 2026 · Updated Dec. 22, 2026</div>
+<div class="hb-dates">Posted Sept. 24, 2026 &middot; Page look updated Dec. 27, 2026 · Updated Dec. 22, 2026</div>
 <header class="band"><div class="wrap">
   <a class="brandmark" href="index.html">Weber County Hive — Candidates 2026</a>
   <nav class="topnav"><a href="index.html">Docket</a><a href="https://webercountyhive.substack.com" target="_blank" rel="noopener">Substack</a></nav>
@@ -225,9 +248,24 @@
   </div>
 </div></div>
 
-<nav class="jumpnav" aria-label="Sections"><div class="wrap">
-  <a href="#start">Start here</a><a href="#words">Words</a><a href="#money">Grover&rsquo;s money</a><a href="#spending">Spending</a><a href="#smith-money">Smith&rsquo;s money</a><a href="#record">Grover&rsquo;s record</a><a href="#alpine">Alpine link</a><a href="#stands">Where they stand</a><a href="#disclosure">Disclosure forms</a><a href="#connections">Connections</a><a href="#compete">Can they compete?</a><a href="#rubric">Rubric</a><a href="#ask">Questions</a><a href="#limits">Limits</a>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#start">Start here</a>
+<a href="#words">Words</a>
+<a href="#money">Grover&rsquo;s money</a>
+<a href="#spending">Spending</a>
+<a href="#smith-money">Smith&rsquo;s money</a>
+<a href="#record">Grover&rsquo;s record</a>
+<a href="#alpine">Alpine link</a>
+<a href="#stands">Where they stand</a>
+<a href="#disclosure">Disclosure forms</a>
+<a href="#connections">Connections</a>
+<a href="#compete">Can they compete?</a>
+<a href="#rubric">Rubric</a>
+<a href="#ask">Questions</a>
+<a href="#limits">Limits</a>
 </div></nav>
+</details>
 
 <section id="start"><div class="wrap">
   <div class="eyebrow">START HERE</div>
@@ -283,6 +321,7 @@
         <div class="flip-face flip-back"><div>Members call out yes or no together. The record shows only whether it passed, not who voted which way.</div></div></div></button>
 
   </div>
+<p class="hx-words"><a href="https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-terms.html">See all words we explain &rarr;</a></p>
 </div></section>
 
 <section id="money"><div class="wrap">
@@ -774,6 +813,10 @@
   <div class="record-card" style="margin-top:10px;">
     <h3>S.B. 188 (2025): the borrowing cap exemption</h3>
     <p>S.B. 86 (2024) had capped how much school districts could borrow through lease revenue bonds, which don&rsquo;t go to voters. Grover&rsquo;s S.B. 188, &ldquo;School District Modifications,&rdquo; was signed March 17, 2025. The exemption was added in the House Education Committee on Feb. 27, 2025, in an amendment moved by Rep. Matt MacPherson (12&ndash;0). It says a lease revenue bond issued by a new or reorganized district after voters in the divided district rejected a general obligation bond, where voters in the new area had approved it, &ldquo;is not subject to the combined total limitation&rdquo; &ldquo;due to the prior approval of voters within the new or reorganized new school district.&rdquo;</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb188-lease-revenue-bonds.html#:~:text=The%20exemption%20was%20added%20Feb.%2027%2C%202025">S.B. 188: how the exemption got in &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> Same bill. That page shows who moved the amendment and the vote.</p></div>
+</div>
+
     <ul style="margin:0;padding-left:18px;">
       <li>Rep. Stephanie Gricius presented it in the House committee &ldquo;with the assistance of Julie King, Alpine School District Board of Education,&rdquo; per the minutes.</li>
       <li>Every recorded vote on the bill was unanimous. The steps that changed its content, including a Senate floor substitute and the adoption of a conference committee&rsquo;s version on the session&rsquo;s last day, were voice votes.</li>
